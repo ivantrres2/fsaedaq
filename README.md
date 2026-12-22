@@ -57,6 +57,6 @@
 
 * Open Display Creator, you will find the project in the splash screen:
 
-![dc](assets\5.png)
+![dc](assets/5.png)
 
 * Pat yourself on the back, you just installed the newest ```CC-EV1 Michigan 2027``` Display File.
