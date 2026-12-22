@@ -1,0 +1,2011 @@
+<?xml version="1.0"?>
+<Configuration Locale="English_United States.1252" DefaultLocale="C">
+ <Group Name="">
+  <Parameter Name="ECU.Acceleration.X.Sensor.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal G Sensor X]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.X.Sensor.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.X.Sensor.Offset.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Y.Sensor.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal G Sensor Y]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Y.Sensor.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Y.Sensor.Offset.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Z.Sensor.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal G Sensor Z]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Z.Sensor.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Acceleration.Z.Sensor.Offset.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Battery.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Battery Positive]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Battery.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Battery.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Battery.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Sensor 5V0 A.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5.0V A]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Sensor 5V0 B.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5.0V B]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Sensor 6V3.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 6.3V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 1V2.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 1.2V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 1V5.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 1.5V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 1V8.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 1.8V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 2V5.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 2.5V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 3V3.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 3.3V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal 7V0.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal 7.0V]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="ECU.Internal Temperature.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Internal Temperature]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Logging.Delay">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Throttle.Mapping.Parameters.Deadband">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Throttle.Mapping.Parameters.Maximum Demand">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Throttle.Mapping.Parameters.Selected Map">
+   <Cell Type="enum">
+<![CDATA[Map A Linear]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Throttle.Mapping.Maps.A Linear">
+   <X>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Throttle.Mapping.Maps.B Wet">
+   <X>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Throttle.Mapping.Maps.C Endurance">
+   <X>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Throttle.Mapping.Maps.D Sport">
+   <X>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Throttle.Mapping.Maps.E Sport Plus">
+   <X>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="ratio">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="6,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="7,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="8,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="9,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="10,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Brake.Disc Temp.FWD.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 3]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.FWD.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.FWD.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.FWD.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.FWD.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.FWD.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Absolute]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Brake.Disc Temp.FWD.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="C">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Brake.Disc Temp.RWD.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 4]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.RWD.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.RWD.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.RWD.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.RWD.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Disc Temp.RWD.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Absolute]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Brake.Disc Temp.RWD.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="C">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Brake.Pressure.FWD.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 1]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.FWD.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[4.49999988079071045e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.FWD.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.FWD.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.FWD.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.FWD.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V B]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Brake.Pressure.FWD.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[5.00000000000000000e-01]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[4.50000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="Pa">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[1.03421390000000000e+07]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[2.06842780000000000e+07]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Brake.Pressure.RWD.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 6]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.RWD.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[4.49999988079071045e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.RWD.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.RWD.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.RWD.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.RWD.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V A]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Brake.Pressure.RWD.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[5.00000000000000000e-01]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[4.50000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="Pa">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[1.03421390000000000e+07]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[2.06842780000000000e+07]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Brake.Pressure.Parameters.Front Engage Thres">
+   <Cell Type="f32" Unit="Pa">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Brake.Pressure.Parameters.Rear Engage Thres">
+   <Cell Type="f32" Unit="Pa">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 1]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Circumference.Value">
+   <Cell Type="f32" Unit="m">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Pitch Threshold.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Timeout.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Scale.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Teeth.Value">
+   <Cell Type="f32">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Sample Teeth.Value">
+   <Cell Type="u32">
+<![CDATA[0x00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Pin.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Pin.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FL.Sensor.Pin.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Wheel Speed.FL.Sensor.Pin.Hysteresis.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Wheel Speed.FL.Sensor.Pin.Debounce.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="s">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Wheel Speed.FR.Sensor Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 2]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Circumference.Value">
+   <Cell Type="f32" Unit="m">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Pitch Threshold.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Timeout.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Scale.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Teeth.Value">
+   <Cell Type="f32">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Sample Teeth.Value">
+   <Cell Type="u32">
+<![CDATA[0x00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Pin.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Pin.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.FR.Sensor.Pin.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Wheel Speed.FR.Sensor.Pin.Hysteresis.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Wheel Speed.FR.Sensor.Pin.Debounce.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="s">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Wheel Speed.RL.Sensor Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 3]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Circumference.Value">
+   <Cell Type="f32" Unit="m">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Pitch Threshold.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Timeout.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Scale.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Teeth.Value">
+   <Cell Type="f32">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Sample Teeth.Value">
+   <Cell Type="u32">
+<![CDATA[0x00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Pin.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Pin.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RL.Sensor.Pin.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Wheel Speed.RL.Sensor.Pin.Hysteresis.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Wheel Speed.RL.Sensor.Pin.Debounce.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="s">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Wheel Speed.RR.Sensor Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 4]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Circumference.Value">
+   <Cell Type="f32" Unit="m">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Pitch Threshold.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Timeout.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Scale.Value">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Teeth.Value">
+   <Cell Type="f32">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Sample Teeth.Value">
+   <Cell Type="u32">
+<![CDATA[0x00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Pin.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Pin.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Wheel Speed.RR.Sensor.Pin.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Wheel Speed.RR.Sensor.Pin.Hysteresis.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Table Name="Wheel Speed.RR.Sensor.Pin.Debounce.Value">
+   <X>
+    <Cells Type="f32" Unit="Hz">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="s">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="DHAB.High Range.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 7]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="DHAB.High Range.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[4.49999988079071045e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="DHAB.High Range.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="DHAB.High Range.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="DHAB.High Range.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="DHAB.High Range.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V A]]>
+   </Cell>
+  </Parameter>
+  <Table Name="DHAB.High Range.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[5.00000000000000000e-01]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[4.50000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="A">
+     <Cell Site="0,0,0">
+<![CDATA[-3.50000000000000000e+02]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[3.50000000000000000e+02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Steering Angle.Sensor.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 8]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Steering Angle.Sensor.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[4.49999988079071045e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Steering Angle.Sensor.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Steering Angle.Sensor.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Steering Angle.Sensor.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Steering Angle.Sensor.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V B]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Steering Angle.Sensor.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[5.00000000000000000e-01]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[4.50000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="deg">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[1.75000000000000000e+02]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[3.50000000000000000e+02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Suspension Shock Travel.FL.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 10]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FL.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FL.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FL.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FL.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FL.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V B]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Suspension Shock Travel.FL.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[5.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="m">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[3.81000004708766937e-02]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[7.62000009417533875e-02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Suspension Shock Travel.FR.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 11]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FR.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FR.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FR.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FR.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.FR.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V B]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Suspension Shock Travel.FR.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[5.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="m">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[3.81000004708766937e-02]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[7.62000009417533875e-02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Suspension Shock Travel.RL.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 12]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RL.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RL.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RL.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RL.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RL.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V A]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Suspension Shock Travel.RL.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[5.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="m">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[3.81000004708766937e-02]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[7.62000009417533875e-02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Suspension Shock Travel.RR.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 13]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RR.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RR.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[5.19999980926513672e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RR.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[1.00000001490116119e-01]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RR.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Suspension Shock Travel.RR.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Sensor 5 0V A]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Suspension Shock Travel.RR.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[2.50000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[5.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="m">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[3.81000004708766937e-02]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[7.62000009417533875e-02]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Cooling.Sensor.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 14]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Sensor.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Sensor.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Sensor.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Sensor.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Sensor.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Absolute]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Cooling.Sensor.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="C">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Cooling.Pump.Bridge Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 1]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Cooling.Pump.Temperature Threshold">
+   <Cell Type="f32" Unit="C">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Lamp Check.Duration">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Test Params.BMS Fault">
+   <Cell Type="enum">
+<![CDATA[False]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Test Params.IMD Fault">
+   <Cell Type="enum">
+<![CDATA[False]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Test Params.BSPD Fault">
+   <Cell Type="enum">
+<![CDATA[False]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Test Params.Reset">
+   <Cell Type="enum">
+<![CDATA[False]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Hysteresis.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Debounce.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.Reset.Button.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Digital Input 1]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BMS.BMS Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 2]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.IMD Fault Voltage">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.Voltage.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 5]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.Voltage.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.Voltage.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.Voltage.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.IMD.IMD Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 8]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.BSPD Fault Voltage">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.Voltage.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 6]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.Voltage.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.Voltage.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.Voltage.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.BSPD.BSPD Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 7]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.R2M Ready Voltage">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.Voltage.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Universal Digital Input 7]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.Voltage.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.Voltage.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.Voltage.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.R2M.R2M Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 6]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.TSSI.TSSI Green Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 5]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Lamps.TSSI.TSSI Red Lamp Drive.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 4]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="CAN.BAMOCAR.Mode.Value">
+   <Cell Type="enum">
+<![CDATA[500kbps]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="CAN.BMS.Mode.Value">
+   <Cell Type="enum">
+<![CDATA[500kbps]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="CAN.Sensors n Dash.Mode.Value">
+   <Cell Type="enum">
+<![CDATA[1Mbps]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Parameters.A Released">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Parameters.A Full Pressed">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Parameters.B Released">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Parameters.B Full Pressed">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 16]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.A.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Absolute]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Drive Control.APPS.Modules.A.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Drive Control.APPS.Modules.B.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Analogue Voltage Input 15]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.B.Diagnostic.Low.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.B.Diagnostic.High.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.B.Diagnostic.Delay.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.B.Voltage.Filter.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.APPS.Modules.B.Voltage.Reference.Value">
+   <Cell Type="enum">
+<![CDATA[Absolute]]>
+   </Cell>
+  </Parameter>
+  <Table Name="Drive Control.APPS.Modules.B.Translation">
+   <X>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </X>
+   <Body>
+    <Cells Type="f32" Unit="V">
+     <Cell Site="0,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="1,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="2,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="3,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="4,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+     <Cell Site="5,0,0">
+<![CDATA[0.00000000000000000e+00]]>
+     </Cell>
+    </Cells>
+   </Body>
+  </Table>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Hysteresis.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Debounce.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.R2D Button.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Digital Input 2]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Hysteresis.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Debounce.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Buttons.Modules.Neutral Button.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Digital Input 3]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.R2D.Buzzer.Duration">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.R2D.Buzzer.Output.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Half Bridge Output 3]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Pullup Control.Value">
+   <Cell Type="enum">
+<![CDATA[Off]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Active Edge.Value">
+   <Cell Type="enum">
+<![CDATA[Falling Edge]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Threshold.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Hysteresis.Value">
+   <Cell Type="f32" Unit="V">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Debounce.Value">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Interlocks.R2M.R2M Input.Resource.Value">
+   <Cell Type="enum">
+<![CDATA[Digital Input 4]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.Driver Demand.Parameters.Maximum Demand">
+   <Cell Type="f32" Unit="ratio">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+  <Parameter Name="Drive Control.BAMOCAR.Rx.Watchdog.Timeout">
+   <Cell Type="f32" Unit="s">
+<![CDATA[0.00000000000000000e+00]]>
+   </Cell>
+  </Parameter>
+ </Group>
+</Configuration>
